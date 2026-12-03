@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-02T08:06:25.558781+00:00",
+  "generatedAt": "2026-12-03T12:43:58.643365+00:00",
   "records": [
     {
       "id": "306",
@@ -12773,7 +12773,7 @@
     },
     {
       "id": "1105",
-      "name": "Cidadao do Amanha-Pinhais, E - Ef M",
+      "name": "Cidadao do Amanha-Pinhais, C - Ef M",
       "municipality": "Pinhais",
       "network": "Privada"
     },
