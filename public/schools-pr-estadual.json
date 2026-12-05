@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-03T12:43:58.643365+00:00",
+  "generatedAt": "2026-12-05T18:59:06.133986+00:00",
   "records": [
     {
       "id": "20",
@@ -5735,7 +5735,7 @@
     },
     {
       "id": "388",
-      "name": "Jose Sarmento Filho, C E-Ef M",
+      "name": "Jose Sarmento Filho, E E-Ef M",
       "municipality": "Iretama",
       "network": "Estadual"
     },
