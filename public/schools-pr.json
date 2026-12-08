@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-07T23:58:45.713920+00:00",
+  "generatedAt": "2026-12-08T22:09:05.740672+00:00",
   "records": [
     {
       "id": "20",
@@ -32351,7 +32351,7 @@
     },
     {
       "id": "2689",
-      "name": "Reference, C - Ef M",
+      "name": "Reference, C - Ei Ef M",
       "municipality": "Laranjeiras do Sul",
       "network": "Privada"
     },
@@ -43210,6 +43210,12 @@
       "network": "Privada"
     },
     {
+      "id": "1613",
+      "name": "Centro de Educ Profissional Evoluitec",
+      "municipality": "Paranavai",
+      "network": "Privada"
+    },
+    {
       "id": "1435",
       "name": "Educarte, C E I",
       "municipality": "Paranavai",
@@ -43847,7 +43853,7 @@
     },
     {
       "id": "1765",
-      "name": "Zilda Arns, E-Ei Ef Mod Ed Esp",
+      "name": "Zilda Arns, E-Ef Mod Ed Esp",
       "municipality": "Pato Branco",
       "network": "Privada"
     },
@@ -59892,6 +59898,12 @@
     {
       "id": "1016",
       "name": "Bilingue Surdos Anne Sullivan-E Ed -Eief",
+      "municipality": "Umuarama",
+      "network": "Privada"
+    },
+    {
+      "id": "2691",
+      "name": "Bosque Mananciais-Unid Umuar,e Do-Eief",
       "municipality": "Umuarama",
       "network": "Privada"
     },
