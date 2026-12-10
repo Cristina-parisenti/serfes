@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-08T22:09:05.740672+00:00",
+  "generatedAt": "2026-12-10T01:05:16.037075+00:00",
   "records": [
     {
       "id": "241",
@@ -15130,6 +15130,12 @@
       "network": "Municipal"
     },
     {
+      "id": "1585",
+      "name": "Abilio Alves de Araujo, Cmei Pastor",
+      "municipality": "Irati",
+      "network": "Municipal"
+    },
+    {
       "id": "1364",
       "name": "Alexandre Iarema, C M E I",
       "municipality": "Irati",
@@ -27522,6 +27528,12 @@
     {
       "id": "315",
       "name": "Vercidilio S de Oliveira, C M E I",
+      "municipality": "Santa Tereza do Oeste",
+      "network": "Municipal"
+    },
+    {
+      "id": "323",
+      "name": "Vilson Redivo, E M - Ei Ef",
       "municipality": "Santa Tereza do Oeste",
       "network": "Municipal"
     },

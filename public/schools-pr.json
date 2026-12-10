@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-08T22:09:05.740672+00:00",
+  "generatedAt": "2026-12-10T01:05:16.037075+00:00",
   "records": [
     {
       "id": "20",
@@ -29410,6 +29410,12 @@
       "network": "Estadual"
     },
     {
+      "id": "1585",
+      "name": "Abilio Alves de Araujo, Cmei Pastor",
+      "municipality": "Irati",
+      "network": "Municipal"
+    },
+    {
       "id": "1364",
       "name": "Alexandre Iarema, C M E I",
       "municipality": "Irati",
@@ -42742,6 +42748,12 @@
       "network": "Privada"
     },
     {
+      "id": "2108",
+      "name": "Instituto Professora Daniele, Caee",
+      "municipality": "Paranagua",
+      "network": "Privada"
+    },
+    {
       "id": "1756",
       "name": "Ipec, C-Ei Efm",
       "municipality": "Paranagua",
@@ -52528,6 +52540,12 @@
       "network": "Municipal"
     },
     {
+      "id": "323",
+      "name": "Vilson Redivo, E M - Ei Ef",
+      "municipality": "Santa Tereza do Oeste",
+      "network": "Municipal"
+    },
+    {
       "id": "307",
       "name": "Mundo Feliz, E-Ei Ef Mod Ed Esp",
       "municipality": "Santa Tereza do Oeste",
@@ -54827,7 +54845,7 @@
     },
     {
       "id": "3612",
-      "name": "Divina Misericordia,e -Ef M",
+      "name": "Divina Misericordia,c -Ef M",
       "municipality": "Sao Jose dos Pinhais",
       "network": "Privada"
     },
@@ -59908,14 +59926,14 @@
       "network": "Privada"
     },
     {
-      "id": "2632",
-      "name": "Cent Educ Profis Geniuscte",
+      "id": "176",
+      "name": "Carmelus Nossa Senhora do Carmo, C -Efm",
       "municipality": "Umuarama",
       "network": "Privada"
     },
     {
-      "id": "176",
-      "name": "Centro Educ Global, C-Ef M",
+      "id": "2632",
+      "name": "Cent Educ Profis Geniuscte",
       "municipality": "Umuarama",
       "network": "Privada"
     },
