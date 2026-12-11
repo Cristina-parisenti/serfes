@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-10T01:05:16.037075+00:00",
+  "generatedAt": "2026-12-11T03:34:52.339925+00:00",
   "records": [
     {
       "id": "20",
@@ -29735,7 +29735,7 @@
     },
     {
       "id": "388",
-      "name": "Jose Sarmento Filho, E E-Ef M",
+      "name": "Jose Sarmento Filho, E E-Ef",
       "municipality": "Iretama",
       "network": "Estadual"
     },
@@ -53238,6 +53238,12 @@
     {
       "id": "817",
       "name": "Ladislau Serzisko, C M E I Pe",
+      "municipality": "Sao Jeronimo da Serra",
+      "network": "Municipal"
+    },
+    {
+      "id": "833",
+      "name": "Maria Suely dos S Guillen, Cmei",
       "municipality": "Sao Jeronimo da Serra",
       "network": "Municipal"
     },
