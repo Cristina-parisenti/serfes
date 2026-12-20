@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-14T02:06:45.562180+00:00",
+  "generatedAt": "2026-12-20T15:57:14.623788+00:00",
   "records": [
     {
       "id": "20",
@@ -3671,7 +3671,7 @@
     },
     {
       "id": "15328",
-      "name": "Lucy Requiao de M E Silva, E E-Ei Ef M E",
+      "name": "Lucy Requiao de M E Silva, E E-Ef M E",
       "municipality": "Curitiba",
       "network": "Estadual"
     },
@@ -6821,7 +6821,7 @@
     },
     {
       "id": "3396",
-      "name": "Paulo Freire, C E Prof-E F M",
+      "name": "Paulo Freire, C E Prof-Efmp",
       "municipality": "Londrina",
       "network": "Estadual"
     },
@@ -7295,7 +7295,7 @@
     },
     {
       "id": "150",
-      "name": "Izabel, C E Princ-E F M P",
+      "name": "Izabel, C E Princ-E F M",
       "municipality": "Marilena",
       "network": "Estadual"
     },
@@ -12629,7 +12629,7 @@
     },
     {
       "id": "437",
-      "name": "Sebastiao Parana, C E Dr-Em Profis N",
+      "name": "Sebastiao Parana, C E Dr-Efm Profis N",
       "municipality": "Wenceslau Braz",
       "network": "Estadual"
     },

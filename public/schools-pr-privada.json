@@ -1,7 +1,7 @@
 {
   "source": "Consulta Escolas/SEED-PR",
   "sourceUrl": "https://www.consultaescolas.pr.gov.br/consultaescolas/pages/templates/initial2.xhtml",
-  "generatedAt": "2026-12-14T02:06:45.562180+00:00",
+  "generatedAt": "2026-12-20T15:57:14.623788+00:00",
   "records": [
     {
       "id": "306",
@@ -1278,6 +1278,12 @@
     {
       "id": "593",
       "name": "Andres Kasper, Cei",
+      "municipality": "Campina Grande do Sul",
+      "network": "Privada"
+    },
+    {
+      "id": "755",
+      "name": "B C Evolucao,e-Ef",
       "municipality": "Campina Grande do Sul",
       "network": "Privada"
     },
@@ -3850,6 +3856,12 @@
       "network": "Privada"
     },
     {
+      "id": "20941",
+      "name": "Centro Educ Profis Radio E Televisao",
+      "municipality": "Curitiba",
+      "network": "Privada"
+    },
+    {
       "id": "8968",
       "name": "Centro Educ Profis Rosa Mistica",
       "municipality": "Curitiba",
@@ -4426,12 +4438,6 @@
       "network": "Privada"
     },
     {
-      "id": "11608",
-      "name": "Espaco Infantil, C E I",
-      "municipality": "Curitiba",
-      "network": "Privada"
-    },
-    {
       "id": "18700",
       "name": "Espaco Livre, C E I",
       "municipality": "Curitiba",
@@ -4638,6 +4644,12 @@
     {
       "id": "20720",
       "name": "Fesp, C - Em",
+      "municipality": "Curitiba",
+      "network": "Privada"
+    },
+    {
+      "id": "20933",
+      "name": "First Christian Classical School,e -Eief",
       "municipality": "Curitiba",
       "network": "Privada"
     },
@@ -5256,6 +5268,12 @@
     {
       "id": "15204",
       "name": "Luan Muller, E-Ef Mod Ed Esp",
+      "municipality": "Curitiba",
+      "network": "Privada"
+    },
+    {
+      "id": "11608",
+      "name": "Luddy Espaco Infantil, Cei",
       "municipality": "Curitiba",
       "network": "Privada"
     },
@@ -13378,6 +13396,12 @@
       "network": "Privada"
     },
     {
+      "id": "4365",
+      "name": "Polo Ibresp - Inst Bra Educ Prof Sp",
+      "municipality": "Ponta Grossa",
+      "network": "Privada"
+    },
+    {
       "id": "4322",
       "name": "Polo Sesi Cic Ponta Grossa",
       "municipality": "Ponta Grossa",
@@ -15880,6 +15904,12 @@
       "network": "Privada"
     },
     {
+      "id": "2390",
+      "name": "Carmelus N Sra do Carmo,junior, E - Eief",
+      "municipality": "Umuarama",
+      "network": "Privada"
+    },
+    {
       "id": "176",
       "name": "Carmelus Nossa Senhora do Carmo, C -Efm",
       "municipality": "Umuarama",
@@ -15900,12 +15930,6 @@
     {
       "id": "940",
       "name": "Centro Educ Profis Adamantina",
-      "municipality": "Umuarama",
-      "network": "Privada"
-    },
-    {
-      "id": "2390",
-      "name": "Centro de Educacao Global Junior, E-Eief",
       "municipality": "Umuarama",
       "network": "Privada"
     },
